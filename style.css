@@ -1,0 +1,255 @@
+*{
+    margin: 0;
+    font-family: Arial;
+    border: border-box; /*border will be inside the padding area */
+}
+.navBar{
+    height: 60px;
+    background-color: #0F1111;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.navLogo{
+    height: 50px;
+    width: 100px;
+    
+}
+.logo{
+    background-image: url(logo.webp);
+    height: 50px;
+    background-size: cover;
+    width: 100%;
+}
+.border{
+    border: white;
+    border-radius: 2 px;
+} 
+.border:hover{
+    border:1px solid white;
+}
+
+/* BOX 2 */
+
+.add-first{
+    font-size: 12px;
+    color: #CCCCCC;
+    margin-left: 15px;
+
+}
+.add-second{
+    font-size: 14px;
+    color: #FFFFFF;
+    margin-left: 3px;
+}
+.add-icon{
+    display: flex;
+    align-items: center;
+}
+
+/* search-box */
+.nav-search{
+    display: flex;
+    justify-content: space-evenly;
+    margin-left: 20px;
+    width:660px;
+    height:40px;
+    
+}
+.search-select{
+    background-color: #f3f3f3;
+    width: 50px;
+    text-align: center;
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+    border:none;
+}
+
+.nav-search:hover{
+    border-color: orange;
+    border-radius: 4px;
+    border-style: solid;
+}
+.search-input{
+    width: 100%;
+    font-size: 1rem;
+    border: none;
+}
+
+.search-icon{
+    background-color: orange;
+    width: 45px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    font-size: 1.2rem;
+    color: black;
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px;
+
+}
+
+.search-icon:hover{
+    background-color: darkgoldenrod;
+    cursor: pointer;
+}
+
+.Nav-first{
+    font-size: 12px;
+}
+
+.Nav-second{
+    font-size: 14px;
+
+}
+
+.arrow{
+    cursor: pointer;
+    margin-left: 0;
+}
+.Cart i{
+    display: flex;
+    font-size: 30px;
+}
+
+.Cart{
+    display: flex;
+}
+.cart-font{
+    font-size: 16px;
+    margin-top: 9px;
+}
+
+/* second -panel */
+.panel{
+   display: flex;
+   height:35px;
+   background-color: #222f3d;
+   color: white;
+   align-items: center;
+   justify-content: space-evenly;
+}
+.panel-ops p{
+    display: inline;
+    margin-left: 15px;
+}
+.panel-ops{
+    width: 70%;
+    font-size: 14px;
+}
+
+/* hero section */
+.hero-section{
+    background-image: url("background.jpg");
+    height:300px;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+.hero-msg{
+    background-color: white;
+    height: 40px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    font-size: 14px;
+    width:80%;
+    margin-bottom: 45px;
+}
+.hero-msg a{
+    color: #007185;
+}
+
+/* 
+shop section */
+
+.shop-section{
+    display: flex;
+    justify-content: space-evenly;
+    background: url("background2.jpg");
+    height:350px;
+    background-size: cover;
+
+}
+.box img{
+    height:200px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+    
+}
+.box {
+
+    height:280px;
+    width:23%;
+    background-color: white;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 0 15px;
+    margin-top: 20px;
+   
+
+}
+.box-contetn{
+    margin-left: 15px;
+    margin-right: 10px;
+}
+.box-contetn h6{
+    color: #007185;
+    cursor: pointer;
+}
+
+/* footer */
+.foot-panel1{
+    color: white;
+    background-color: #37475a;
+    height: 35px;
+    align-items: center;
+    justify-content: center;
+    display: flex
+;
+ 
+}
+
+.foot-panel2{
+    background-color: #222f3d;
+    color: white;
+    height: 300px;
+    display: flex;
+    justify-content: space-evenly;
+    
+}
+ul{
+    margin-top: 30px;
+}
+
+ul a{
+    display: block;
+    font-size: 0.85rem;
+    margin-top: 10px;
+    color: grey;
+}
+
+.foot-panel3{
+    background-color: #0F1111;
+    color: white;
+    padding-top: 10px;
+    
+    height: 40px;
+    
+
+}
+.first{
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    font-size: 12px;
+}
+.second{
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    font-size: 12px;
+    
+}
